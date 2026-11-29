@@ -67,4 +67,4 @@ NLP with LLMs · Survey Design · Sampling Methods · ETL
 
 ---
 
-*From data to decisions — powered by statistics, code, and curiosity.*
+*Good models are accurate. Great ones are explainable*
