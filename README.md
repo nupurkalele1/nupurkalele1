@@ -62,7 +62,7 @@ NLP with LLMs · Survey Design · Sampling Methods · ETL
 - [View Resume](Nupur_Kalele_Data_Scientist.pdf)
 
 ## 📫 Let's Connect
-- LinkedIn: [add your LinkedIn URL]
+- LinkedIn: (https://www.linkedin.com/in/nupurkalele/)
 - Email: nupur.k1@outlook.com
 
 ---
